@@ -4,6 +4,7 @@ Original whitepaper and its translations were found at [bitcoin.org](https://bit
 * [English (Original)](bitcoin.pdf)
 * [Bahasa Indonesia](bitcoin_id.pdf)
 * [Català](bitcoin_ca.pdf)
+* [Dansk](bitcoin_da.pdf)
 * [Deutsch](bitcoin_de.pdf)
 * [Español (España)](bitcoin_es.pdf)
 * [Español (Latinoamericano)](bitcoin_es_latam.pdf)
